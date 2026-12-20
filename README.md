@@ -32,10 +32,10 @@ Colombian Air Force captain (UH-60 Black Hawk copilot / UH-1 pilot) transitionin
 
 | | Project | What it does | Stack | Status | Links |
 |:--:|---|---|---|:--:|---|
-| 🏋️ | **rehab-strength** | 🧪 **Nothing to upload** — one click loads a synthetic dataset, so a stranger can explore every tab with zero real health data · three data sources → weekly snapshot with freshness badges · SHAP-explained models · sleep-quality classifier **ROC-AUC 0.77 ± 0.15** (5-fold), wide enough that it is directional, not diagnostic | `Python` `Streamlit` `Pandas` | ![](https://img.shields.io/badge/live-2ea44f?style=flat) | **[Live app »](https://rehab-strength.streamlit.app)** · [Repo](https://github.com/POLUX89/rehab-strength) |
-| 📰 | **NLP-Fake-News-Colombia** | BETO fine-tuned on **2,935 ColombiaCheck fact-checks** (harvested from ClaimReview markup) · macro-F1 **0.405** vs 0.386 TF-IDF baseline · `Verdadero` scores **0.00** and the model card says so — it is not a truth detector | `Transformers` `BETO` `Streamlit` | ![](https://img.shields.io/badge/live-2ea44f?style=flat) | **[Live demo »](https://beto-colombiacheck.streamlit.app/)** · [🤗 Model](https://huggingface.co/polux89/beto-colombiacheck) · [Repo](https://github.com/POLUX89/NLP-Fake-News-Colombia) |
-| ⚡ | **Forecast-Energy-StockChange-Colombia** | **1.1M raw records → 101,256 gap-free hourly observations** of Colombia's spot price since 2015, refreshed daily by a self-updating GitHub Actions pipeline. Naive settlement-version ordering left **47% of hours stale** | `Python` `Time series` `GitHub Actions` | ![](https://img.shields.io/badge/in_progress-8a6100?style=flat) | [Repo](https://github.com/POLUX89/Forecast-Energy-StockChange-Colombia) |
-| 🚁 | **ASRS Rotorcraft NLP** | **MSc thesis** — taxonomic coverage of NASA ASRS incident narratives in rotorcraft operations. Domain expertise from 1500+ flight hours applied to model auditing and disaggregated evaluation | `Python` `NLP` `Transformers` | ![](https://img.shields.io/badge/thesis-8957e5?style=flat) | *private until defense* |
+| 🏋️ | **rehab-strength** | 🧪 **Nothing to upload:** one click opens every tab with synthetic data · joins workouts, sleep and recovery into one weekly view · SHAP-explained models, tuned for F2 and validated in time order | `Python` `Streamlit` `Pandas` | ![](https://img.shields.io/badge/live-2ea44f?style=flat) | **[Live app »](https://rehab-strength.streamlit.app)** · [Repo](https://github.com/POLUX89/rehab-strength) |
+| 📰 | **NLP-Fake-News-Colombia** | BETO fine-tuned on **2,935 ColombiaCheck fact-checks** · macro-F1 **0.405** vs 0.386 for TF-IDF · recognizes **none of the true claims**, so it is not a truth detector · next: [evidence-retrieval-co](https://github.com/POLUX89/evidence-retrieval-co), evidence instead of verdicts | `Transformers` `BETO` `Streamlit` | ![](https://img.shields.io/badge/live-2ea44f?style=flat) | **[Live demo »](https://beto-colombiacheck.streamlit.app/)** · [🤗 Model](https://huggingface.co/polux89/beto-colombiacheck) · [Repo](https://github.com/POLUX89/NLP-Fake-News-Colombia) |
+| ⚡ | **Forecast-Energy-StockChange-Colombia** | **1.1M raw records → 100,000+ consecutive hours** of Colombia's electricity spot price since 2015, refreshed every morning by GitHub Actions · same table built in pandas and SQL, tested to agree · forecasting models come next | `Python` `SQL (DuckDB)` `GitHub Actions` | ![](https://img.shields.io/badge/in_progress-8a6100?style=flat) | [Repo](https://github.com/POLUX89/Forecast-Energy-StockChange-Colombia) |
+| 🚁 | **ASRS Rotorcraft NLP** | **MSc thesis:** how well do NASA's ASRS incident taxonomies cover helicopter operations? | `Python` `NLP` | ![](https://img.shields.io/badge/thesis-8957e5?style=flat) | *private until defense* |
 
 ### 🛠️ Tech & Tools
 
@@ -43,9 +43,9 @@ Colombian Air Force captain (UH-60 Black Hawk copilot / UH-1 pilot) transitionin
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97_Transformers-FFD21E?style=flat)
-![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat&logo=spacy&logoColor=white)
 ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-web_scraping-43B02A?style=flat)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logoColor=black)
